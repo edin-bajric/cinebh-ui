@@ -121,4 +121,4 @@ Fill in the environment variables in the `docker-compose.yml` file, then run:
 docker-compose up --build
 ```
 
-The frontend will be running on `http://localhost`. 🚀
+The frontend will be running on `http://localhost`.
